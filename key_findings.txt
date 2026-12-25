@@ -1,0 +1,21 @@
+DECODELABS DATA ANALYTICS – PROJECT 4: DATA VISUALIZATION
+
+Dataset: 250 order records from the synthetic practice dataset used in Projects 1–3.
+Total calculated revenue: 971,953.14
+Average calculated revenue per row: 3,887.81
+Highest-revenue product: Soundwave (218,745.09; 22.5% of total)
+Highest-revenue month: 2024-02 (126,346.25)
+Most frequent order status: Delivered (70 records; 28.0%)
+Delivered status share: 28.0%
+
+Story (SCR):
+Situation: The dataset contains 250 order records across 5 product labels and 4 order statuses.
+Complication: Revenue and order volume are not evenly distributed across products and months; the charts identify where activity is concentrated.
+Resolution: Review stock and campaign planning around the leading product and peak month, and investigate status mix to identify possible fulfilment bottlenecks. These are recommendations for further investigation, not proof of causes.
+
+Important limitations:
+1. This is a synthetic practice dataset, not real DecodeLabs or company customer data.
+2. Revenue is calculated as Quantity × Unit_Price; it is not a source-provided revenue field.
+3. Each CSV row is treated as one order record for order counts.
+4. City labels are retained as supplied. Similar labels such as Mumbai/mumbai/BOM and Pondicherry/Puducherry may refer to the same place; city comparisons require normalization first.
+5. No causal claims are made from these descriptive charts.
